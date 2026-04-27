@@ -66,6 +66,4 @@ Multiple machine learning models were evaluated including Logistic Regression, D
 
 Based on evaluation metrics, Decision Tree was considered the most suitable model for fraud detection as it provided better balance in identifying fraudulent transactions.
 
-## 👨‍💻 Author
 
-Anagha B Panicker
